@@ -1,0 +1,3597 @@
+
+14 yoshli bolada qonning miqdori tana massaiga nisbatan necha % tashkil etadi?
+====
+#0,07
+====
+0,08
+====
+0,05
+====
+0,06
+
++++++
+
+Yangi tug‘ilgan bolaning yuragi qanday shaklda bo‘ladi?
+====
+#Deyarli sharsimon
+====
+Konussimon
+====
+Piramidasimon
+====
+Kubsimon
+
++++++
+
+Bolalarda yurakning massasi ularning tirik massasini necha %tashkil etadi?
+====
+#0,63-0,80
+====
+0,48-0,52
+====
+0,80-0,97
+====
+0,40-0,48
+
++++++
+
+Yangi tug‘ilgan bolaning maksimal bosimi nechchiga teng?
+====
+#76 mm.sim. ust
+====
+70 mm.sim. ust
+====
+60 mm.sim. ust
+====
+96 mm.sim. ust
+
++++++
+
+Yangi tug‘ilgan bolaning minimal bosimi nechchiga teng?
+====
+#40-50 mm.sim. ust
+====
+50-60 mm.sim. ust
+====
+30-40 mm.sim. ust
+====
+35-40 mm.sim. ust
+
++++++
+
+14 yoshda qon katta va kichik qon aylanish doiralarida to‘liq aylanib chiqishi uchun qancha vaqt zarur?
+====
+#18,5 s dan ortiq vaqt
+====
+16 s dan ortiq vaqt
+====
+20,5 s dan ortiq vaqt
+====
+16,5 s dan ortiq vaqt
+
++++++
+
+3 yoshda qon katta va kichik qon aylanish doiralarida to‘liq aylanib chiqishi uchun qancha vaqt zarur?
+====
+#15 s
+====
+19 s
+====
+11 s
+====
+13 s
+
++++++
+
+Yangi tug‘ilgan bolalarda qon katta va kichik qon aylanish doiralarida to‘liq aylanib chiqishi uchun qancha vaqt zarur?
+====
+#12 s
+====
+15 s
+====
+10 s
+====
+9 s
+
++++++
+
+8-9 yoshli bolada jismoniy ish vaqtida maksimal puls nechchi bo‘ladi?
+====
+#184
+====
+190
+====
+145
+====
+174
+
++++++
+
+Odam tashqi muhitdan nafas olganda asosan qaysi gazni yutib, qaysi gazni tashqariga chiqaradi?
+====
+#kislorod yutib, karbonat angidrid chiqaradi
+====
+karbonat angidrid yutib, kislorod chiqaradi
+====
+vodorod gazini yutib, karbonat angidrid chiqaradi
+====
+ozonni yutib, kislorod chiqaradi
+
++++++
+
+Lipaza nimani parchalaydi?
+====
+#Yog‘larni
+====
+Oqsillarni
+====
+Uglevodni
+====
+Sutni
+
++++++
+
+Qaysi nafas olishda organizm bilan tevarak muhit o‘rtasida o‘pka orqali gazlar almashinuvi sodir bo‘ladi?
+====
+#tashqi nafas olish
+====
+ichki nafas olish
+====
+qon va to‘qimalar o‘rtasida nafas olish
+====
+qon va hujayralar o‘rtasida nafas olish
+
++++++
+
+Bronxiollalar tarmoqlanib oxirida nima bilan tugaydi.?
+====
+#Alviolla
+====
+Plevra
+====
+Hiqildoq
+====
+O‘pka
+
++++++
+
+Qaysi nafas olish organi konussimon shaklda bo‘lib, ustki qismi uchi, pastki qismi esa asosi deyiladi ?
+====
+#o‘pka
+====
+traxeya
+====
+hiqildoq
+====
+burun bo‘shlig‘i
+
++++++
+
+Nafas harakatlarining boshqarilishi qaysi miya tomonidan amalga oshiriladi?
+====
+#uzunchoq miya
+====
+o‘rta miya
+====
+miyacha
+====
+miya ko‘prigi
+
++++++
+
+35. O‘pkani o‘rab turadigan maxsus parda nima deb nomlanadi?
+====
+#plevra 
+====
+periost
+====
+fasiya
+====
+seroz
+
++++++
+
+36. Burun bo‘shlig‘ining ichki shilliq yuzasi qanday to‘qimadan iborat?
+====
+#Epiteliya
+====
+Biriktiruvchi
+====
+Tog‘ay
+====
+Muskul
+
++++++
+
+Bolalarning burun yo‘llari voyaga yetgan odamlarniki singari holatga qaysi yoshga kelib to‘liq shakllangan bo‘ladi?
+====
+#14-15 yoshga
+====
+15-16 yoshga
+====
+13-14 yoshga
+====
+12-13 yoshga
+
++++++
+
+O‘pkada qancha alveollalar bor?
+====
+#350 minggacha
+====
+450 minggacha
+====
+250 minggacha
+====
+150 minggacha
+
++++++
+
+Yangi tug‘ilgan bolada qon umumiy tana vaznini  necha %ini tashkil etadi?
+====
+#0,15
+====
+0,25
+====
+0,1
+====
+0,05
+
++++++
+
+Seroz suyuqligi qayerda bo‘ladi?
+====
+#O‘pkaning plevralararo bo‘shlig‘ida
+====
+Alveollalarda
+====
+Bronxlar orasida
+====
+O‘pkaning ichki qismida
+
++++++
+
+Nafas olishda qaysi muskullar ahamiyatli?
+====
+#Qovurg‘alararo va diafragma muskullari
+====
+Faqat qovurg‘alararo muskullar
+====
+Faqat diafragma muskuli
+====
+Qorin va diafragma muskullari
+
++++++
+
+Yangi tug‘ilgan bolalarda qanday nafas olish kuzatiladi?
+====
+#Diafragmali nafas olish
+====
+Yelkadan nafas olish
+====
+Qorin tipidagi nafas olish
+====
+Ko‘krak tipidagi nafas olish
+
++++++
+
+Ko‘krak tipidagi nafas olish qaysi yoshdagi bolalarga xos?
+====
+#3-7 yosh
+====
+1-2 yosh
+====
+2-5 yosh
+====
+8-9 yosh
+
++++++
+
+Voyaga yetgan odam daqiqasiga necha marta nafas oladi?
+====
+#15-18 marta
+====
+17-20 marta
+====
+13-15 marta
+====
+10-15 marta
+
++++++
+
+Plevra pardalari qaysi organni o`raydi?
+====
+#O`pkalarni
+====
+Halqumni
+====
+Traxeyani
+====
+Hiqildoqni
+
++++++
+
+Voyaga yetgan bolada o`pkaning tiriklik sig`imi qanchaga teng?
+====
+#3000-3500 ml
+====
+2000-2500 ml
+====
+1000-1500 ml
+====
+6000-7000 ml
+
++++++
+
+Nafas olinayotganda tashqi muhitdan necha foiz kislorod (O2) yutiladi?
+====
+#0,2094
+====
+0,325
+====
+0,163
+====
+0,0009
+
++++++
+
+Nafas chiqarganda tashqi muhitga necha foiz kislorod (O2) chiqaradi?
+====
+#0,163
+====
+0,2094
+====
+0,109
+====
+0,0009
+
++++++
+
+49. Odamning hazm qilish kanalining uzunligi o‘rtacha necha metr bo‘ladi?
+====
+#8-10 m
+====
+4-5m
+====
+10-15m
+====
+20-25 m
+
++++++
+
+50. Katta odamlarda jami tishlar soni nechta bo‘ladi?
+====
+#32
+====
+22
+====
+34
+====
+24
+
++++++
+
+Katta yoshli sog‘lom odamning og‘iz bo‘shlig‘ida jami bo‘lib nechta qoziq tishlar mavjud?
+====
+#4
+====
+8
+====
+12
+====
+2
+
++++++
+
+So‘lak tarkibida qaysi ferment mavjud?
+====
+#ptialin fermenti
+====
+pepsin fermenti
+====
+tripsin
+====
+lipaza
+
++++++
+
+Oshqozon shirasi kimyoviy jihatdan qanday xususiyatiga ega?
+====
+#Kislotali
+====
+Ishqorli
+====
+Asosli
+====
+Neytral
+
++++++
+
+Hid bilish hujayralari joylashgan shilliq pardaning yuzasi qancha?
+====
+#5 sm2
+====
+7 sm2
+====
+3 sm2
+====
+4 sm2
+
++++++
+
+Organizmdagi eng katta bez bo‘lib, og‘irligi 1,5 kg gacha keladigan ovqat hazm qilish organini ko‘rsating?
+====
+#jigar
+====
+me’da osti bezi
+====
+o‘n ikki barmoqli ichak
+====
+qizilo‘ngach
+
++++++
+
+Qaysi ovqat hazm qilish organi shilliq qavatining ostida 14 mln.dan ko‘proq bezlari joylashgan bo‘ladi?
+====
+#oshqozon
+====
+ingichka ichak
+====
+yo‘g‘on ichak
+====
+o‘n ikki barmoqli ichak
+
++++++
+
+Bolalarda 6-8 oylik bo‘lganda qanday tishlar chiqadi?
+====
+#Sut tishlar
+====
+Doimiy tishlar
+====
+Aql tishlar
+====
+Oziq tishlar
+
++++++
+
+14-15 yoshga borib qanday tishlar chiqib bo‘lgan bo‘ladi?
+====
+#Doimiy tishlar
+====
+Sut tishlar
+====
+Aql tishlar
+====
+Oziq tishlar
+
++++++
+
+Bolalarda ko‘p uchraydigan tish kasalligi 
+====
+#Kariyes
+====
+Emal
+====
+Dentin
+====
+Tish qiyshayishi
+
++++++
+
+Tishlar ovqatni qanday parchalaydi?
+====
+#Mexanik
+====
+Kimyoviy
+====
+Fermentli
+====
+So‘lakli
+
++++++
+
+Oshqazonda qaysi kislota bo‘ladi?
+====
+#Xlorid kislota
+====
+Sulfat kislota
+====
+Nitrat kislota
+====
+Karbon kislota
+
++++++
+
+Qaysi vitamin organizmning o‘sish va rivojlanishida, teri ustki qavati holatini normal saqlashda, ko‘z o‘tkirligini yaxshi bo‘lishini ta’minlashda muhim ahamiyatga ega?
+====
+#A –vitamin
+====
+C- vitamin
+====
+K- vitamin
+====
+E –vitamin
+
++++++
+
+Yo’g’on ichakning harorati nechaga teng?
+====
+#37,2 0C
+====
+36,6 0C
+====
+38 0C
+====
+40 0C
+
++++++
+
+O`t suyuqligining vazifasi
+====
+#Yog`li ovqatlarni parchalaydi
+====
+Suvni parchalaydi
+====
+Uglevod parchalaydi
+====
+Oqsilni parchalaydi
+
++++++
+
+Yangi tug‘ilgan chaqaloqda necha kunligida shirinlikka nisbatan adekvat reaksiya sodir bo‘ladi?
+====
+#8-10 kundan
+====
+12-14 kundan
+====
+7-8 kundan
+====
+5-7 kundan
+
++++++
+
+Analizatorlar uch qismdan tashkil topgan bo‘lib, ular……?
+====
+#retseptor qismi, o‘tkazuvchi qism, markaziy qism
+====
+sezuvchi qism, retseptor qismi, o‘tkazuvchi qism
+====
+ko‘rish qismi, markaziy qismdan, o‘tkazuvchi qism
+====
+o‘tkazuvchi qism, markaziy qismdan, uzatuvci qism
+
++++++
+
+Akkomodatsiya bu …. ?
+====
+#ko‘zning moslanishi
+====
+ko‘zning qisqarishi
+====
+ko‘z kasalligi
+====
+ko‘zning yoshlanishi
+
++++++
+
+Yaqindan ko‘rishda narsalarning tasviri to‘r pardaning ……hosil bo‘ladi.
+====
+#oldida
+====
+orqasida
+====
+ustida
+====
+o‘zida
+
++++++
+
+Uzoqdan ko‘rishda narsalarning tasviri to‘r pardaning ……hosil bo‘ladi.
+====
+#orqasida
+====
+oldida
+====
+ustida
+====
+o‘zida
+
++++++
+
+Spektrda necha xil rang bo‘ladi?
+====
+#8
+====
+5
+====
+2
+====
+12
+
++++++
+
+Tashqi quloq bilan o‘rta quloq o‘rtasida eshitish organining qaysi qismi joylashgan?
+====
+#eshitish yo‘li
+====
+eshitish suyakchalari
+====
+chig‘anoq
+====
+nogora parda
+
++++++
+
+Ko‘rish analizatorining retseptorlari qayerda joylashgan?
+====
+#Ko‘z to‘r pardasida
+====
+Quloqda
+====
+Burunda
+====
+Tilda
+
++++++
+
+Eshitish analizatori orqali qanday ta’sir qabul qilinadi?
+====
+#Tovush to‘lqinlari
+====
+Kimyoviy
+====
+Yorug‘lik
+====
+Harorat
+
++++++
+
+Hid bilish analizatori retseptorlari qayerda joylashgan?
+====
+#Burun bo‘shlig‘ida
+====
+Tilning uchida
+====
+Quloq suprasida
+====
+Ko‘z soqqasida
+
++++++
+
+Teri-sezgi analizatori qanday ta’sirlarni qabul qiladi?
+====
+#Harorat, bosim, og‘riqni
+====
+Yorug‘lik va tovushni
+====
+Ta’m va hidni
+====
+Faqat haroratni
+
++++++
+
+Qaysi yoshda eshitish analizatori to‘liq takomillashadi?
+====
+#1,5 yosh
+====
+2,5 yosh
+====
+0,5 yosh
+====
+1 yosh
+
++++++
+
+Nechta qon guruhi bor?
+====
+#4 ta
+====
+3 ta
+====
+2 ta
+====
+5 ta
+
++++++
+
+Ko‘zning shox pardasidada nima bo‘maydi?
+====
+#Qon tomirlar
+====
+Muskullar
+====
+Nerv hujayralari
+====
+Pigmentlar
+
++++++
+
+Yangi tug‘ilgan bolalarda qaysi sezgisi yaxshi rivojlangan?
+====
+#taktil
+====
+echitish
+====
+ko‘rish
+====
+hid
+
++++++
+
+Bizning ko‘zlarimiz qanchaga yaqin oraliq ranglarni ajrata oladi?
+====
+#200 yaqin
+====
+100 yaqin
+====
+10 yaqin
+====
+400 yaqin
+
++++++
+
+Har bir ko‘ruv nervida qancha nerv tolalari bor?
+====
+#1 mln.ga yaqin
+====
+0,5 mln.ga yaqin
+====
+0,7 mln.ga yaqin
+====
+4 mln.ga yaqin
+
++++++
+
+Nog‘ora parda qanday shaklda va qalinligi qancha?
+====
+#oval shaklda, qalinligi 0,1 mm 
+====
+sharsimon shaklda, qalinligi 0,1 mm
+====
+sharsimon shaklda, qalinligi 0,2 mm
+====
+oval shaklda, qalinligi 0,2 mm
+
++++++
+
+Odam qulog‘ining tovush sezadigan muayyan chegarasi sekundiga nechadan necha gs gacha bo‘lgan tovush to‘lqinlarini sezadi?
+====
+#14 dan 2000 gs
+====
+16 dan 20000 gs
+====
+1 dan 1000 gs
+====
+6 dan 1000 gs
+
++++++
+
+Hidlarni to‘liq ajrata olish necha oylikdan boshlanadi?
+====
+#4
+====
+3
+====
+5
+====
+2
+
++++++
+
+Eng yirik qon tomir?
+====
+#Aorta
+====
+Vena
+====
+Arteriya
+====
+Kapelliyar
+
++++++
+
+Ogohlantiruvchi emlashlar yoki davolovchi zardoblami kiritish yo‘li bilan orttiriladigan immunitet nima deb ataladi?
+====
+#Sun’iy ortirilgan immunitet
+====
+Ortirilgan immunitet
+====
+Tabiiy immunitet
+====
+Immunitet
+
++++++
+
+Trombositlar qayerda hosil bo‘ladi?
+====
+#qizil ilikda va taloqda 
+====
+qizil ilik va jigarda
+====
+taloq va jigarda
+====
+jigarda va limfada
+
++++++
+
+Trombotsitlarning hayotining davomiyligi necha kun davom etadi?
+====
+#5-7 kun
+====
+8-10 kun
+====
+3-6 kun
+====
+2-3 kun
+
++++++
+
+Voyaga yetgan odamda qizilo‘ngach qancha bo‘ladi?
+====
+#25 sm
+====
+15 sm
+====
+35 sm
+====
+20 sm
+
++++++
+
+Me’dada ozuqalar qanchagacha saqlanadi?
+====
+#4 soatdan 11 soatgacha
+====
+2 soatdan 8 soatgacha
+====
+5 soatdan 12 soatgacha
+====
+2 soatdan 10 soatgacha
+
++++++
+
+O‘t suyuqligi qaychi ichakka ajraladi?
+====
+#O‘n ikki barmoqli ichakka
+====
+Ingichka ichakka
+====
+Yo‘g‘on ichakka
+====
+To‘g‘ri ichakka
+
++++++
+
+Yo‘g‘on ichakning uzunligi qancha?
+====
+#1.5-2 m
+====
+3-4 m
+====
+1-1,5 m
+====
+0,5-1 m
+
++++++
+
+Uglevodlar qonga qanday shaklda so‘riladi?
+====
+#Glyukoza
+====
+Gletserin
+====
+Fruktoza
+====
+Saxaroza
+
++++++
+
+Gemoglabin tarkibida qaysi element bor?
+====
+#Temir
+====
+Magniy
+====
+Natriy
+====
+Kalsiy
+
++++++
+
+Oq qon tanachalari qaysi?
+====
+#Leykotsit
+====
+Eritrotsit
+====
+Trombotsit
+====
+Gemoglabin
+
++++++
+
+Qon bosimini o‘lchash, puls va nafas olish tezligini o‘lchash antropometrik ko‘rsatgichlarning qaysinisiga kiradi?
+====
+#Fiziometriya
+====
+Samotoskopiya
+====
+Samotometriya
+====
+Vizometriya
+
++++++
+
+Ovqat ratsioni tuzishda umumiy foizning necha qismi tushlikka to‘g‘ri kelishi kerak?  
+====
+#0,35
+====
+0,25
+====
+0,15
+====
+0,45
+
++++++
+
+Ko‘zni ko‘rish o‘tkirligini aniqlashda Golovin jadvalidan foydalaniladi. Jadvaldagi harflar nechta qatordan iborat?
+====
+#12
+====
+15
+====
+8
+====
+5
+
++++++
+
+Ovqat hazm qilish sistemasida ovqatning to‘liq hazm bo‘lishi qancha vaqt davom etadi?
+====
+#24 soatdan 48 soatgacha
+====
+48 soat
+====
+12-20 soat
+====
+1-3 soat
+
++++++
+
+Tinch holatda bola necha marta nafas oladi?
+====
+#16
+====
+12
+====
+20
+====
+10
+
++++++
+
+Yurakning vazifasi….
+====
+#nasos
+====
+filtr
+====
+qonni tozalash
+====
+qon hosil qilish
+
++++++
+
+Nog‘ara parda quloqning qayerida joylashgan?
+====
+#O‘rta quloq
+====
+Ichki quloq
+====
+Tashqi quloq
+====
+Quloq suprasida
+
++++++
+
+Bosh miya katta yarim sharlar po‘stlog‘ining o‘ng va chap tomonlari ensa qismida qaysi markaz joylashgan?
+====
+#Ko‘rish
+====
+Tinglash
+====
+Eshitish
+====
+Hissiyot 
+
++++++
+
+Quyosh nuri bilan chiniqtirish vositasi nima?
+====
+#Quyosh vannasini qabul qilish
+====
+Quyoshda ko‘p  yurish
+====
+Quyosh nuri tik tushadigan joyda jismoniy mashq qilish
+====
+Quyosh nuri ta’sirida cho‘milish
+
++++++
+
+Teri gigienasiga nimalar kiradi?
+====
+#Terini doimo toza saqlash va yod mikroblardan saqlash
+====
+Teri osti yoј bezlarini qurib qolishdan saqlash.
+====
+Terini mexanik, fizik ta’siridan saqlash
+====
+Terini issiq va sovuq suv bilan yuvish.
+
++++++
+
+Analizatorlar necha qismdan iborat?
+====
+#3 qism
+====
+2 qism
+====
+4 qism
+====
+1 qism
+
++++++
+
+Tabiiy immunitet qanday hosil bo’ladi?
+====
+#tug’ma bo’ladi
+====
+orttirilgan
+====
+sun’iy
+====
+inyeksiya orqali
+
++++++
+
+Ko‘z soqqasining devori qanday qismlardan iborat?
+====
+#Tashqi, o‘rta, ichki 
+====
+Yuza va ichki
+====
+Oqsil va muskul
+====
+Tashqi va o‘rta
+
++++++
+
+Ko‘zdagi qaysi muskul qisqarganda ko‘z qorachig‘i kengayadi?
+====
+#Radial muskullar
+====
+Silliq muskullar
+====
+To‘r parda muskuli 
+====
+Kengayish muskullarga bog‘liq emas
+
++++++
+
+Rangdor pardaning o‘rta qismi nima deb ataladi?
+====
+#Ko‘z qorachig‘i
+====
+Rangdor to‘r
+====
+Ko‘z soqqasi
+====
+Tomirli parda
+
++++++
+
+To‘r pardada qancha retseptor bor?
+====
+#130 mln
+====
+135 mln
+====
+120 mln
+====
+125 mln
+
++++++
+
+Ranglarni ko‘rish jarayonida qaysi retseptorlar ishtirok etadi?
+====
+#Kolbacha retseptorlar
+====
+Tayoqcha retseptorlar
+====
+Ruffin tanachalari
+====
+Krauze 
+
++++++
+
+Ko‘zdagi to‘r pardasi retseptorlari to‘g‘ri ko‘rsatilgan javobni belgilang.
+====
+#tayoqcha va kolbacha
+====
+faqat kolbacha
+====
+faqat tayoqcha
+====
+osteoblast
+
++++++
+
+Tashqi quloq qismga nimalar kiradi?
+====
+#Quloq suprasi va tashqi eshituv yo‘li
+====
+Quloq suprasi
+====
+Maxsus bezchalar
+====
+Yevstaxiy nayi
+
++++++
+
+Odam qulog‘i qancha miqdordagi tovush to‘lqinlarini sezadi?
+====
+#16-20000 gs
+====
+12-20000 gs
+====
+10-20000 gs
+====
+20-20000 gs
+
++++++
+
+Otit qanday kasallik?
+====
+#O‘rta quloqning yallig‘lanishi
+====
+Tashqi quloqning yallig‘lanishi
+====
+Ichki quloqning yallig‘lanishi
+====
+Quloqning yallig‘lanishi
+
++++++
+
+Quloqdagi endolimfa suyuqligi qaerda joylashgan bo‘ladi?
+====
+#Labirint ichida
+====
+Chig‘anoqda
+====
+Eshituv yo‘lida
+====
+Evstaxiy nayida
+
++++++
+
+Yurak necha kameradan iborat?
+====
+#4
+====
+3
+====
+2
+====
+1
+
++++++
+
+O`smirlarda qizil va yashil rangni farqlamaslik qanday kasallik deyiladi?
+====
+#Doltonizm
+====
+Gemofiliya
+====
+Anemiya
+====
+Autizm
+
++++++
+
+O`smirlarda qon ivimasligi qaysi kasallik hisoblanadi?
+====
+#Gemofiliya
+====
+Doltonizm
+====
+Anemiya
+====
+Autizm
+
++++++
+
+Ko‘zni ko‘rish o‘tkirligini tekshirishda tekshiriluvchi nech metr masofaga o‘tkaziladi?
+====
+#5
+====
+10
+====
+3
+====
+4
+
++++++
+
+Golovin jadvalidagi 1 qatordagi harflar necha metrdan ko‘rinadi?
+====
+#50
+====
+100
+====
+25
+====
+40
+
++++++
+
+O‘smirlarda ovqat rasionida kechki ovqat necha % ni tashkil qiladi?
+====
+#0,15
+====
+0,05
+====
+0,1
+====
+0,2
+
++++++
+
+O‘smirlarda ovqat rasionida nonushta necha % ni tashkil qiladi?
+====
+#20-25%
+====
+15-20%
+====
+10-15%
+====
+25-30%
+
++++++
+
+O‘smirlarda ovqat rasionida tushlik ovqat necha % ni tashkil qiladi?
+====
+#35-40%
+====
+45-50%
+====
+10-115%
+====
+20-25%
+
++++++
+
+O‘smirlarda ovqat rasionida ikkinchi tushlik necha % ni tashkil qiladi?
+====
+#0,15
+====
+0,05
+====
+0,1
+====
+0,2
+
++++++
+
+Yer qazuvchilar, shaxtyorlar, konchilar bir sutkada qancha energiya sarf qiladi?
+====
+#4500-5000 kkal
+====
+3000-2500 kkal
+====
+2000-2500 kkal
+====
+5000-5500 kkal
+
++++++
+
+Makaronning tarkibida qanday organik modda ko‘p?
+====
+#Uglevod
+====
+Oqsil
+====
+Qand
+====
+Yog‘
+
++++++
+
+Kam  jismoniy kuch sarf qiluvchilarga kimlar kiradi?
+====
+#o‘quvchilar va vrachlar
+====
+shaxtyorlar
+====
+yer qazuvchilar
+====
+chilangarlar
+
++++++
+
+O‘smirlarning o‘sishi va rivojlanishi uchun eng zarur bo‘lgan go‘shtning tarkibida nisbatan eng ko‘p qanday oziq moddalar bor?
+====
+#oqsil 
+====
+yog‘
+====
+uglevod
+====
+suv
+
++++++
+
+O‘smirlarning o‘sishi va rivojlanishi uchun eng zarur bo‘lgan nonning tarkibida eng ko‘p qanday oziq moddalar bor?
+====
+#uglevod 
+====
+yog‘
+====
+oqsil
+====
+Suv
+
++++++
+
+O‘smirlar organizmida “A”vitamin yetishmasa qanday kasallik kelib chiqadi?
+====
+#Shapko‘rlik 
+====
+Suyaklar mo‘rtlashadi
+====
+Soch to‘kiladi
+====
+Qon kamayadi
+
++++++
+
+Qaysi mevalarda vitamin  “C’ ko‘p bo‘ladi?
+====
+#limon
+====
+o‘rik
+====
+qovun
+====
+anjir
+
++++++
+
+O‘smirlarda vitaminlar yetishmasa qanday kasallik kelib chiqadi?
+====
+#Avitaminoz
+====
+Seroz
+====1
+skolleoz
+====
+gemofiliya
+
++++++
+
+Ma’za bilish analizatori qayerda joylashgan?
+====
+#tilda
+====
+qo‘lda
+====
+ko‘z
+====
+oshqozonda
+
++++++
+
+Tashqi quloq nima vazifani bajaradi?
+====
+#Tovush to‘lqinlarini yig‘ish
+====
+Tovushlarni taxlil qilish
+====
+Shovqinni ajratish
+====
+Magnit to‘lqinlarini yig‘ish
+
++++++
+
+Sistolik bosim qanday nomlanadi?
+====
+#Maksimal qon bosimi
+====
+Minimal qon bosimi
+====
+Atmosfera bosimi
+====
+Buyrak bosimi
+
++++++
+
+Eritrositlar qancha kun yashaydi?
+====
+#120
+====
+90
+====
+60
+====
+140
+
++++++
+
+Diastolik bosim qanday nomlamadi?
+====
+#Minimal qon bosimi
+====
+Maksimal qon bosimi
+====
+Atmosfera bosimi
+====
+Buyrak bosimi
+
++++++
+
+Rivo Rochchi va Korotkov usulida nima o‘lchanadi?
+====
+#Qon bosimi
+====
+Nafas tezligi
+====
+Yurak urushi
+====
+Buyrak bosimi
+
++++++
+
+Yelka arteriyasida o‘smirlarda maksimal qon bosimi qancha?
+====
+#110-115mm
+====
+70-75mm
+====
+120-125mm
+====
+100-110mm
+
++++++
+
+Yelka arteriyasida minimal qon bosimi nechchiga teng?
+====
+#70-75mm 
+====
+110-115mm
+====
+60-65mm
+====
+65-70mm
+
++++++
+
+Pnevmaniya kasalligi qayerni zararlaydi?
+====
+#O‘pka
+====
+Jigar
+====
+Qon
+====
+Buyrak
+
++++++
+
+Yuqori nafas yo‘li infeksiyasi kasalliklarini toping.
+====
+#gripp
+====
+gastrit
+====
+appendisit
+====
+Seroz
+
++++++
+
+Virusli kasallikni toping.
+====
+#gepatit
+====
+gastrit
+====
+appendisit
+====
+gemofiliya
+
++++++
+
+Tashqi nafas organizmni qayerida boradi?
+====
+#Tashqi muhit va o‘pka orasida
+====
+To‘qimalarda
+====
+Yurakda
+====
+Buyrakda
+
++++++
+
+Yurakni o‘zini qon bilan ta’minlovchi qon tomirlar
+====
+#Toj tomir
+====
+Aorta
+====
+Uyqu arteriyasi
+====
+Kovak vena
+
++++++
+
+Bolalarda nafas olishda havo traxeya va bronxlardan so‘nq qayerga tushadi?
+====
+#Alveolalarga
+====
+jigarga 
+====
+buyrakka
+====
+yurakka
+
++++++
+
+Alveolalar bu….
+====
+#O‘prada joylashgan havo pufakchalari
+====
+Buyrak nefronlari
+====
+Yurak klapanlari
+====
+Darvoza venasi
+
++++++
+
+Burin bo‘shlig‘ida joylashgan xilpillovchi tukchalar nima vazifani bajaradi?
+====
+#Chang zarralarni ushlab qoladi
+====
+Zararsizlantiradi
+====
+Havoni ilitadi
+====
+Mikroblarni o‘ldiradi
+
++++++
+
+O‘ng qo‘lning 4 barmog‘ini tekshiriluvchining bilak arteriyasiga qo‘yib nima o‘lchanadi?
+====
+#puls
+====
+nafas tezligi
+====
+arteriya ishi
+====
+bilak kuchi
+
++++++
+
+Sog‘lom odamda yurak urishi pulslar soni 2 minutda o‘rtacha qancha?
+====
+#144-170 ta
+====
+72-85 ta
+====
+85-90 ta
+====
+180-200 ta
+
++++++
+
+Talabalardagi ko‘zning ko‘rish o‘tkirligini jadval asosida o‘rganiladi?
+====
+#Golovin jadvali 
+====
+Amfimov jadvali
+====
+Mendeleev jadvali
+====
+Pifagor jadvali
+
++++++
+
+Qaysi rang ko‘zni o‘ta toliqtiradi?
+====
+#qizil
+====
+yashil
+====
+qora
+====
+oq
+
++++++
+
+Qaysi rang ko‘zga dam beradi?
+====
+#yashil
+====
+qora
+====
+oq
+====
+qizil
+
++++++
+
+O‘smirlarda 1mm3 qonda qancha miqdorda leykositlar uchraydi? 
+====
+#6-8 ming
+====
+8-10ming 
+====
+3-4 ming
+====
+2-3 ming
+
++++++
+
+O‘smirlarda 1mm3 qonda qancha miqdorda eritrositlar uchraydi? 
+====
+#4,5-5,5 million
+====
+4-6 million
+====
+3-4 million
+====
+6 million
+
++++++
+
+O‘smirlarda 1mm3 qonda qancha miqdorda trombositlar uchraydi? 
+====
+#200-400ming
+====
+400-600ming
+====
+100-200 ming
+====
+200-300 ming
+
++++++
+
+Ko‘z bilan daftar orasidagi masofa necha sm bo‘lishi kerak?
+====
+#35sm
+====
+40sm
+====
+30sm
+====
+25sm
+
++++++
+
+Yadro qaysi hujayralarda bo‘lmaydi? 
+====
+#eritrositlarda
+====
+lekostilarda
+====
+qizil ilikda                      
+====
+monositlarda
+
++++++
+
+Pavlov oliy nerv faoliyatini birinchii va ikkinchi signal sistemasi bo‘ldi. Birinchi signal sistemasi bu…….
+====
+#Analizatorlar
+====
+Ma’noli nutq
+====
+Tafakkur
+====
+Iste’dod va nutq
+
++++++
+
+10 – 12 yoshdagi bolalarda eshitish bo‘sag‘asi necha ds tashkil qiladi?
+====
+#10 – 12 ds
+====
+11 – 12 ds
+====
+8 – 9  ds
+====
+9 – 10 ds
+
++++++
+
+6 – 7 yoshli boladagi o‘pkaning tiriklik sig‘imi qanday?
+====
+#1000 – 1400 sm3
+====
+1200 – 1600 sm3
+====
+800 – 1000 sm3
+====
+700 – 900 sm3
+
++++++
+
+Suyak ko‘migida qaysi hujayra hosil bo‘ladi?
+====
+#eritrotsit
+====
+trombotsit
+====
+gepototsit
+====
+Leykotsit
+
++++++
+
+Eritrositlar qonda qanday funksiyani  bajaradi?
+====
+#Hujayralarga O2ni tashiydi.
+====
+Qonga oq rang beradi.
+====
+Himoya funksiyasini bajaradi.
+====
+Qon hosil qilishda ishtirok etadi.
+
++++++
+
+Erkaklarda yurak massasi o‘rtacha necha grammga to‘g‘ri keladi?
+====
+#330 gr
+====
+250 gr
+====
+230 gr
+====
+370 gr
+
++++++
+
+Gripp qanday kasallik?
+====
+#Virusli
+====
+Bakteriyali
+====
+shamollash
+====
+yalliglanish
+
++++++
+
+Gastrit qanday kasallik?
+====
+#Oshqozon yallig‘lanishi
+====
+Virusli
+====
+Jigar kasalligi
+====
+Ichaklar kasalligi
+
++++++
+
+O‘rta quloqda nima joylashgan?
+====
+#Nog‘ara parda
+====
+Eshituv suyaklari
+====
+Quloq suprasi
+====
+Lobirint
+
++++++
+
+Halqum bilan o‘rta quloq bo‘shlig‘ini qo‘shib turuvchi eshituv yo‘lini kim aniqlagan?
+====
+#V.Evstaxiy
+====
+P.A.Zagorskiy
+====
+V.M.Bexterov
+====
+I.Purkiniy
+
++++++
+
+Burun bo‘shlig‘ida qanday reseptor joylashgan?
+====
+#hid bilish
+====
+ta’m bilish
+====
+eshitish
+====
+Sezish
+
++++++
+
+Ingichka ichak asosan necha qismdan iborat?
+====
+#3
+====
+2
+====
+1
+====
+6.
+
++++++
+
+IV qon gruppasiga ega bo‘lgan kishi qaysi gruppalarga donor bo‘la oladi?
+====
+#IV gruppalarga
+====
+II va  III gruppalarga
+====
+Hamma gruppaga
+====
+I va IV gruppalarga
+
++++++
+
+Katta yoshdagi odamda eshitish darajasi qancha bo`lishi kerak?
+====
+#14-19 desiball
+====
+10-13 desiball
+====
+10-12 desiball
+====
+17-20 desiball
+
++++++
+
+Kichik yoshdagi bolalarda nafas olishning o`rtacha tezligi minutiga necha marta bo`ladi?
+====
+#20-25
+====
+14-16
+====
+12-15
+====
+20-30
+
++++++
+
+Ko‘ruv organi bolaning necha yoshigacha rivojlanib boradi?
+====
+#11-12 yoshgacha
+====
+10-11 yoshgacha
+====
+9-10 yshgacha
+====
+12-13 yoshgacha
+
++++++
+
+Eshitish analizatori necha qismdan iborat?
+====
+#3 qism
+====
+2 qism
+====
+4 qism
+====
+1 qism
+
++++++
+
+Ko‘zning optik sistemasi qaysilar?
+====
+#Ko‘z gavhari, shishasimon tana
+====
+Shox parda, ko‘z ichi suyuqligi
+====
+Ko‘z yosh bezi, ko‘zni harakatlantiruvchi muskul
+====
+Ko‘ruv nervi
+
++++++
+
+Traxeya qaerda joylashgan?
+====
+#Ko‘krak qafasida
+====
+Qorin bo‘shlig‘ida
+====
+Oyoqda
+====
+Ayiruv organlarida
+
++++++
+
+O‘pkadagi gazlar almashinuvi qayerda boradi?
+====
+#Alveolalarda
+====
+Bronxlarda
+====
+Traxeyada
+====
+Og‘izbo‘shlig‘ida
+
++++++
+
+Odam chuqur nafas chiqarib, chuqur nafas olsa, nafas havosi va qo‘shimcha havodan tashqari o‘pkaga yana 1500 ml havo qoladi. Bu …….. deb ataladi?
+====
+#Rezerv havo
+====
+Qoldiq havo
+====
+Qo‘shimcha havo
+====
+O‘pka havosi
+
++++++
+
+Odam tana temperaturasi necha gradus?
+====
+#36,6
+====
+38,9
+====
+40
+====
+43
+
++++++
+
+Oshqozon osti bezi katta odamlarda necha gramm bo‘ladi?
+====
+#72 gr
+====
+60 gr
+====
+55 gr
+====
+75 gr
+
++++++
+
+Ovqat hazm qilish sistemasini toping?
+====
+#Og‘iz, halqum, qizilo‘ngach, me’da, ingichka – yo‘g‘on ichak, me’da osti bezi, jigar.
+====
+Og‘iz, halqum, hiqildoq, me’da, jigar, buyrak.
+====
+Og‘iz, hiqildoq, qizilo‘ngach,me’da, ichaklar, jigar .
+====
+Og‘iz, halqum, kekirdak, me’da, ichaklar, jigar.
+
++++++
+
+Ovqat mahsulotlari surilishida, jigarni yaxshi ishlashida va uzoq vaqt saqlanganda ham o‘z qiymati va miqdorini yo‘qotmaydigan vitamin qaysi?
+====
+#Nikotin kislota
+====
+Askorbin kislota
+====
+Siankobalamin
+====
+riboflavin
+
++++++
+
+Qonning qaysi hujayrasida temir moddasi ko‘p?
+====
+#eritrositlar
+====
+leykositlar
+====
+oq qon hujayralari
+====
+trombositlar
+
++++++
+
+Qaysi organ uch qismdan, ya’ni uchi, tanasi, ildizdan iborat?
+====
+#Til
+====
+Oshqozon;
+====
+Tish;
+====
+Ichak;
+
++++++
+
+Qaysi yoshda eshituv sezgisi pasayadi?
+====
+#14-15 yoshda
+====
+12-14 yoshda
+====
+10-12 yoshda
+====
+15-16 yoshda
+
++++++
+
+Qonni shaklli elementlariga nimalar kiradi?
+====
+#Eritrositlar, leykositlar, trombositlar
+====
+Qon zordobi, qonplazmasi
+====
+Eritrositlar, qon zordobi
+====
+Leykositlar, fibrogen, fibrin
+
++++++
+
+Qonning hajmi katta yoshli odamlarda tana umumiy vazniga nisbatan qancha % ga to‘g‘ri keladi.
+====
+#6 – 8 %
+====
+5 – 10 %
+====
+4 – 8 %
+====
+10 – 15 %
+
++++++
+
+O‘t pufagi qayerda joylashgan?
+====
+#Jigar
+====
+Ayrisimon bezda
+====
+Gipofiz bezida
+====
+Yurakda
+
++++++
+
+Traxeya uzunligi katta yoshli odamlarda qanchaga teng?
+====
+#11 – 13 sm
+====
+10 – 15 sm
+====
+20 – 25 sm
+====
+7 – 10 sm
+
++++++
+
+Trombositlarning qonda qanday ahamiyati bor?
+====
+#Qonni ivishida yordam beradi.
+====
+Qonni kislorod bilan ta’minlaydi
+====
+Fibrinnifibrinogengaaylantiradi.
+====
+Fibrinogenoqsilinisintezqiladi.
+
++++++
+
+Yurak bo‘lmacha va qorinchalar muskullarining bo‘shashiga deyiladi?
+====
+#Diastola
+====
+Puls;
+====
+Sistema;
+====
+YUraksikli;
+
++++++
+
+197. Yurak devorining tashqi qavati nima deyiladi?
+====
+#Epikard
+====
+Endokard
+====
+Sistola
+====
+Miokard
+
++++++
+
+Toj tomirlar qaysi organlarni oziqlantiradi?
+====
+#yurak
+====
+buyrak
+====
+o‘pka
+====
+Jigar
+
++++++
+
+Himoya vazifasini bajaruvchi hujayra
+====
+#leykotsit
+====
+eritrotsit
+====
+trombotsit
+====
+gepototsit
+
++++++
+
+Eritrositlar qayerda yemiriladi?
+====
+#qora taloqda
+====
+o‘pkada
+====
+buyrakda
+====
+ichaklarda
+
++++++
+
+Oshqozonda oqsillar parchalanishini boshlovchi ferment?
+====
+#Pepsin
+====
+Amilaza
+====
+Maltaza
+====
+Laktaza
+
++++++
+
+O’sish jarayonida nimalar sodir bo’ladi?
+====
+#Hujayralar soni, gavda vazni va antropometrik ko’rsatkichlar ortishi.
+====
+Odamning bo’yining o’sish ko’rsatkichlar ortishi.
+====
+Hujayralar soni, gavda vazni va antropometrik ko’rsatkichlar o’zgarmasligi.
+====
+Hujayralar soni, gavda vazni va antropometrik ko’rsatkichlar kamayishi.
+
++++++
+
+O’sish nima?
+====
+#o’sish tana massasi va hajmining undagi hujayra va to’qimalarning ko’payishi hisobiga oshib borishdir.
+====
+Hujayralar miqdorining ortishi.
+====
+Yurak-tomir, hazmqilish, tayanch-harakatlanish apparati sistemalari  va  boshqa sistemalarning takomillashuvi.
+====
+Hujayralar miqdorining kamayishi.
+
++++++
+
+Tirik organizmda  kechayotgan jarayonlar va ularni  o’rab turgan muhitda hayot kechirishga moslashishini  ta’minlovchi jarayonlar  haqidagi fan nima deyiladi?
+====
+# Fiziologiya.
+====
+Gigiyena.
+====
+Biologiya.
+====
+Sitologiya.
+
++++++
+
+Yangi tug‘ilgan bolaning bo‘yi necha sm bo‘ladi?
+====
+#50 sm.
+====
+75 sm.
+====
+100 sm.
+====
+35 sm.
+
++++++
+
+Qachon bola boshining balandligi gavda uzunligining 1/2 qismiga teng bo’ladi?
+====
+# Yangi tug‘ilgan bola.
+====
+2 yoshli bola.
+====
+25 yoshli bola.
+====
+12 yoshli bola.
+
++++++
+
+Tiriklikning eng kichik birligi nima?
+====
+#Hujayra.
+====
+To’qima.
+====
+Organ.
+====
+Organlar sistemasi.
+
++++++
+
+Akselerasiya termini fanga kim kiritgan?
+====
+# Ye. Kox.
+====
+G. Mendel.
+====
+K. Linney.
+====
+Aristotel.
+
++++++
+
+Rivojlanishning tezlashishini xarakterlovchi murakkab kompleks hodisalar nima deyiladi?
+====
+#Akseleratsiya.
+====
+O’sish.
+====
+Rivojlanish.
+====
+Ko’payish.
+
++++++
+
+Bolalar va o‘smirlar fiziologiyasi instituti tomonidan yoshga oid davrlashlashda 1-10 kunlik bolalar qanday ataladi?
+====
+#Yangi tug’ilgan.
+====
+Chaqaloqlik.
+====
+Bolalikni oldi.
+====
+Birinchi bolalik.
+
++++++
+
+Bolalar va o‘smirlar fiziologiyasi instituti tomonidan yoshga oid davrlashlashda 1-3 yoshli bolalar qanday ataladi?
+====
+Yangi tug’ilgan.
+====
+Chaqaloqlik.
+====
+#Bolalikni oldi.
+====
+Birinchi bolalik.
+
++++++
+
+Har qanday hujayraning bo’linishiga qodir bo’lgan zaruriy qismi nima deyiladi?
+====
+# Yadro.
+====
+Hujayra.
+====
+Sitoplazma.
+====
+Golji apparati.
+
++++++
+
+Sitoplazmaning universal organoidlari qatoriga kirib, hazm fermentlari bilan to’ldirilgan membrana xaltachasi qanday ataladi?
+====
+# Lizosoma.
+====
+Hujayra.
+====
+Sitoplazma.
+====
+Golji apparati.
+
++++++
+
+1953-yilda DNK qo’sh spiral tuzilishini kimlar aniqlagan?
+====
+#Uotsin va Krik.
+====
+Linney va Darvin.
+====
+Linney va Aristotel.
+====
+Kox va Nyuton.
+
++++++
+
+Odamlarni hujayrasida esa nechta xromosoma bor?
+====
+#46 ta.
+====
+62 ta.
+====
+92 ta
+====
+20 ta
+
++++++
+
+Erkakalar jinsiy hujayrasi qanday ataladi?
+====
+#Spermatazoid.
+====
+Tuxum hujayra.
+====
+Yadro 
+====
+Golji apparati
+
++++++
+
+Ovqat hazm qilish sistemasida ovqatning to’liq hazm bo’lishi qancha vaqt davom etadi?
+====
+#24 soatdan 48 soatgacha  
+====
+48 soat
+====
+12-20 soat
+====
+1-3 soat  
+
++++++
+
+Ta’m bilish analizatori qayerda joylashgan?
+====
+#Tilda
+====
+Qo’lda
+====
+Ko’zda
+====
+Oshqozonda
+
++++++
+
+3–5 yoshda ovqat hazm tizimi qanday bo‘ladi?
+====
+#Tizim yetilgan bo‘lib, kattalarnikiga yaqinlashadi
+====
+Fermentlar hali ishlamaydi
+====
+Kislotalilik yo‘q
+====
+Ichaklar shakllanmagan
+
++++++
+
+ Ovqat hazm tizimining asosiy vazifasi qaysi?
+====
+#Oziq moddalarni parchalash va o‘zlashtirish
+====
+Qonni tozalash
+====
+Gormon ishlab chiqarish
+====
+Nafas olishni boshqarish
+
++++++
+
+ Og‘iz bo‘shlig‘ida uglevodlarni parchalovchi ferment qaysi?
+====
+#Amilaza
+====
+Pepsin
+====
+Lipaza
+====
+Tripsin
+
++++++
+
+Yangi tug‘ilgan chaqaloqda oshqozon hajmi taxminan qancha?
+====
+#10–20 ml
+====
+50 ml
+====
+200 ml
+====
+1 litr
+
++++++
+
+ O’t suyuqligi qayerda ishlab chiqariladi?
+====
+#Jigarda
+====
+Oshqozonda
+====
+Ichakda
+====
+Me’daosti bezida
+
++++++
+
+Ichakda yog‘larni emulsiyalovchi moddalar qaysi?
+====
+#O’t suyuqligi
+====
+Amilaza
+====
+Pepsin
+====
+Maltaza
+
++++++
+
+ Ingichka ichakning asosiy vazifasi?
+====
+#Oziq moddalarni so‘rish
+====
+O’t ishlab chiqish
+====
+Ovqatni saqlash
+====
+Toksinlarni chiqarish
+
++++++
+
+Yo‘g‘on ichakning vazifasi qaysi?
+====
+#Suv va tuzlarni qayta so‘rish
+====
+Yog‘larni parchalanish
+====
+Oqsillarni so‘rish
+====
+Vitamin ishlab chiqarish
+
++++++
+
+ Kattalarda oshqozon shirasining kislotaligi qanday?
+====
+#Kuchli kislotali
+====
+Neytral
+====
+Ishqoriy
+====
+O‘rtacha kislotali
+
++++++
+
+Me’daosti bezi qaysi moddalarni parchalaydi?
+====
+#Oqsil, yog‘ va uglevodlar
+====
+Faqat yog‘
+====
+Faqat oqsil
+====
+Faqat uglevod
+
++++++
+
+ Bolalarda so‘lak bezlari yetilmaganligi natijasida nima yuz beradi?
+====
+#Qattiq ovqatni chaynash qiyinlashadi
+====
+Ichak faoliyati kuchayadi
+====
+Kislotalilik ortadi
+====
+Ovqat tez hazm bo‘ladi
+
++++++
+
+ 1 yoshgacha bo‘lgan bolalarda yog‘larni hazm qiluvchi asosiy ferment?
+====
+#Lipaza
+====
+Pepsin
+====
+Amilaza
+====
+Maltaza
+
++++++
+
+Orqa miyadan chiqadigan va bosh miyadan pastga tushadigan nerv yo‘llari qaysi miya orqali o‘tadi?
+====
+#Uzunchoq miya
+====
+Miyacha
+====
+Miya ko‘prigi
+====
+Oraliq miya
+
++++++
+
+Nerv tizimi faoliti organlar va to‘qimalarga borishini ta’minlaydigan qon qaysi sistema bilan o‘zaro bog‘liq holda ishlaydi?
+====
+#Ichki sekretsiya bezlari 
+====
+Ayirish sistema
+====
+Nafas olish sistemasi
+====
+Ovqat  hazm qilish sistemasi
+
++++++
+
+Miya o‘zagi qanday qismlardan tashkil topgan? 
+====
+#Oraliq, o‘rta, ko‘prik, uzunchoq va miyacha
+====
+Oraliq, ko‘prik, uzunchoq va miyacha
+====
+O‘rta, ko‘prik, uzunchoq va miyacha
+====
+Miyacha va orqa miya
+
++++++
+
+Odam tanasidagi juft a’zolarni belgilang.
+====
+#o’pka, buyrak
+====
+taloq, jigar 
+====
+taloq, o’pka
+====
+yurak, buyrak
+
++++++
+
+Periferik nerv tizimiga nimalar kiradi?
+====
+#orqa miyadan chiqadigan 31 juft sezuvchi va xarkatlantiruvchi nerv tolalari  va bosh miyadan chiqadigan 12 juft nervlar
+====
+orqa miyadan chiqadigan 12 juft sezuvchi va xarkatlantiruvchi nerv tolalari  va bosh miyadan chiqadigan 31 juft nervlar
+====
+orqa miyadan chiqadigan 30 juft sezuvchi va xarkatlantiruvchi nerv tolalari 
+====
+bosh miyadan chiqadigan 12 juft nervlar
+
++++++
+
+Nerv tizimining asosiy vazifasi nima?
+====
+Qon hosil qilish
+====
+#Axborotni qabul qilish, qayta ishlash va javob qaytarish
+====
+Ovqat hazm qilish
+====
+Moddalar sintez qilish
+
++++++
+
+Markaziy nerv tizimiga nimalar kiradi?
+====
+#Bosh miya va orqa miya
+====
+Nerv tugunlari
+====
+Muskullar
+====
+Skelet
+
++++++
+
+Nerv hujayrasi qanday ataladi?
+====
+Eritrotsit
+====
+Leykotsit
+====
+#Neyron
+====
+Fibroblast
+
++++++
+
+Neyronning uzun o‘simtasi nima deyiladi?
+====
+Dendrit
+====
+#Akson
+====
+pay
+====
+Sinaps
+
++++++
+
+Nerv impulsini bir tomonga o‘tkazib turuvchi tuzilma?
+====
+Miyelin
+====
+#Sinaps
+====
+hujayra
+====
+Yadro
+
++++++
+
+Somatik nerv tizimi qanday vazifalarni bajaradi?
+====
+Ichki organlarni boshqaradi
+====
+#Skelet muskullarini boshqaradi
+====
+Gormonlar ishlab chiqarish
+====
+Yurak urishini boshqarish
+
++++++
+
+Vegetativ nerv tizimi qaysi organlar ishini boshqaradi?
+====
+Harakatni
+====
+Skelet muskullarini
+====
+#Ichki organlar faoliyatini
+====
+Sezgi organlarini
+
++++++
+
+Bola tug‘ilganda nerv tizimida qaysi jarayon ustun bo’ladi?
+====
+Tormozlanish
+====
+Analiz-sintez
+====
+# Qo‘zg‘alish
+====
+Dominanta
+
++++++
+
+Nerv tolasidagi miyelin qavati qanday vazifa bajaradi?
+====
+Impulsni sekinlashtiradi
+====
+# Impuls tezligini oshiradi
+====
+Qon hosil qiladi
+====
+Gormon ishlab chiqaradi
+
++++++
+
+Vegetativ nerv tizimi bo‘linadi:
+====
+Markaziy va periferik
+====
+Somatik va simpatik
+====
+#Simpatik va parasimpatik
+====
+Oliy va quyi
+
++++++
+
+Qidirish refleksi nima?
+====
+#Bola og‘ziga yaqin bo‘lgan buyumni yoki qo‘lni qidiradi
+====
+Barmoqni bolaning kaftiga qo‘yganingizda, u barmoqni mahkam ushlaydi
+====
+Bola qo‘rqitilganda yoki yuzasida to‘satdan o‘zgarish bo‘lganida, qo‘llarini keng ochib, keyin yig‘adi.
+====
+Yangi tug‘ilgan chaqaloq og‘ziga qo‘yilgan buyumni yoki onaning ko‘kragini so‘rishni boshlshi
+
++++++
+
+Tutish refleksi nima
+====
+#Barmoqni bolaning kaftiga qo‘yganingizda, u barmoqni mahkam ushlaydi
+====
+Bola og‘ziga yaqin bo‘lgan buyumni yoki qo‘lni qidiradi
+====
+Bola qo‘rqitilganda yoki yuzasida to‘satdan o‘zgarish bo‘lganida, qo‘llarini keng ochib, keyin yig‘adi.
+====
+Yangi tug‘ilgan chaqaloq og‘ziga qo‘yilgan buyumni yoki onaning ko‘kragini so‘rishni boshlshi
+
++++++
+
+Odatda maktab doskalari qaysi rangda bo’lishi zarur?
+====
+#jigarrang yoki yashil
+====
+qizil
+====
+sariq
+====
+oq
+
++++++
+
+Nevroz kasalligi kelib chiquvchi sabablar to‘liq ko‘rsatilgan qatorni belgilang.
+====
+#o‘ta charchash, aqliy mehnatning zo‘riqishi, o‘quv yuklamasining ortib ketishi, turli yuqumli kasalliklar, vitamin yetishmasligi, oilaviy notinch xayot, o‘qituvchi bilan o‘quvchi o‘rtasidagi kelishmovchiliklar
+====
+aqliy mehnatning zo‘riqishi, o‘quv yuklamasining ortib ketishi, turli yuqumli kasalliklar
+====
+o‘ta charchash, jismoniy mehnatning zo‘riqishi, o‘quv yuklamasining ortib ketishi, turli yuqumli kasalliklar, vitamin etishmasligi, oilaviy notinch xayot, o‘qituvchi bilan o‘quvchi o‘rtasidagi kelishmovchiliklar
+====
+o‘ta charchash, aqliy mehnatning zo‘riqishi
+
++++++
+
+Psixogigiyena bu….
+====
+#O‘quvchilar ruhiy salomatligini saqlash va mustaxkamlash
+====
+O‘quvchilar sog’ligini gigienaga bog‘lab mustaxkamlash   
+====
+O‘quvchilar jismoniy sog‘lig‘ini saqlash  
+====
+Javob yo‘q
+
++++++
+
+Melanxolik tip bu …
+====
+#Oliy nerv faoliyatida qo‘zg‘aluvchanlik va tormazlanish past bo‘lganlar
+====
+Oliy nerv faoliyatida qo‘zg‘aluvchanlik va tormazlanish yuqori bo‘lganlar
+====
+Oliy nerv faoliyatida qo‘zg‘aluvchanlik past  va tormazlanish yuqori bo‘lganlar
+====
+Oliy nerv faoliyatida qo‘zg‘aluvchanlik yuqoti bo‘lganlar
+
++++++
+
+Xolerik tip bu …
+====
+#Oliy nerv faoliyatida qo‘zg‘aluvchanlik va tormazlanish yuqori bo‘lganlar
+====
+Oliy nerv faoliyatida qo‘zg‘aluvchanlik va tormazlanish past bo’lganlar
+====
+Oliy nerv faoliyatida qo’zg’aluvchanlik past  va tormazlanish yuqori bo‘lganlar
+====
+Oliy nerv faoliyatida qo‘zg‘aluvchanlik past bo‘lganlar
+
++++++
+
+Oliy nerv faoliyati tiplariga qaysilar kiradi?
+====
+#Melanxolik, xolerik, sangvinik,flegmatik
+====
+Melanxolik, xolerik
+====
+Sangvinik,flegmatik
+====
+Melanxolik, xolerik, sangvinik
+
++++++
+
+Nevrozga chalingan bolalarda kasallik belgilari qanday holatlarda namoyon bo‘ladi?
+====
+#Xayolparastlik, o‘jarlik va qaysarlik, qo‘rquv
+====
+Jaxl chiqishi, o‘jarlik va qaysarlik, qo‘rquv
+====
+Xayolparastlik, o‘jarlik va qaysarlik
+====
+qo‘rquv
+
++++++
+
+Oliy nerv faoliyati qaysi tuzilma tomonidan boshqariladi?
+====
+Orqa miya
+====
+ #Katta yarim sharlar po‘stlog‘i 
+====
+Orta miya
+====
+Miyaning ko‘prik qismi
+
++++++
+
+Bolalarda nerv jarayonlarining asosiy xususiyati qanday?
+====
+Tez shakllanishi va barqarorligi
+====
+Sust o‘zgaruvchanligi
+====
+# Tez qo‘zg‘aluvchanligi 
+====
+Tormozlanishning ustunligi
+
++++++
+
+Yosh bolalarda qo‘zg‘alish jarayonining ustun bo‘lishi nimaga olib keladi?
+====
+Diqqatning kuchayishiga
+====
+#Tez charchashga 
+====
+Xotiraning kuchayishiga
+====
+Harakatning sustlashishiga
+
++++++
+
+Oliy nerv faoliyati gigiyenasida muhim omil qaysi?
+====
+Og‘ir jismoniy mehnat
+====
+#Yetarli uyqu va dam olish 
+====
+Kamharakatlik
+====
+Haddan tashqari ovqatlanish
+
++++++
+
+Pavlov bo‘yicha nerv tizimi tiplariga qaysi xususiyat xos?
+====
+Faqat genetik omillar
+====
+#Qo‘zg‘alish va tormozlanish kuchi 
+====
+Miya og‘irligi
+====
+Faqat psixik reaksiya
+
++++++
+
+Oliy nerv faoliyatida tormozlanish funksiyasi qaysi yoshda to‘liq shakllanadi?
+====
+5–6 yosh
+====
+10–12 yosh
+====
+13–15 yosh
+====
+#18–20 yosh 
+
++++++
+
+Aqliy mehnat gigiyenasida muhim talab?
+====
+Uxlashni kamaytirish
+====
+Xona haroratini yuqori qilish
+====
+#Mehnat va dam olish rejimiga rioya qilish 
+====
+Kompyuterdan ko‘proq foydalanish
+
++++++
+
+Yangi tug‘ilgan chaqaloqlarda buyrakning asosiy anatomik xususiyati?
+====
+#Buyrak nisbatan kichik va yetilmagan
+====
+To‘liq shakllangan nefronlar
+====
+Po‘stloq qavati yaxshi rivojlangan
+====
+Nefronlar soni ko‘p
+
++++++
+
+Chaqaloqlarda siydik ajratishning asosiy xususiyati?
+====
+#Suvli, suyultirilgan siydik
+====
+Konsentrlangan siydik
+====
+Juda kam siydik ajratadi
+====
+Siydik tarkibi o‘zgarmaydi
+
++++++
+
+Bolalarda buyrakning filtrlash qobiliyati (GFR) kattalarga nisbatan qanday?
+====
+#Past
+====
+Yuqori
+====
+Bir xil
+====
+Juda yuqori
+
++++++
+
+O‘smirlik davrida ayiruv tizimida qanday o‘zgarish kuzatiladi?
+====
+#Nefronlar faoliyati kuchayadi
+====
+Buyrak massasi kamayadi
+====
+Siydik tarkibi suyultiriladi
+====
+Siydik ajratish normasi pasayadi
+
++++++
+
+Bolalarda suv almashinuvining tez bo‘lishi nimaga olib keladi?
+====
+#Suvsizlanishga tez moyillik
+====
+Doimo kam chanqash
+====
+Siydikning konsentrlanishi
+====
+Buyrak faoliyatining sekinlashishi
+
++++++
+
+Kichik yoshdagi bolalarda ter bezlari sust rivojlanganligi qanday oqibatga olib keladi?
+====
+#Tana harorati yengil ko‘tariladi
+====
+Ko‘p terlash
+====
+Suv yo‘qotilishi kamayadi
+====
+Qon bosimi pasayadi
+
++++++
+
+Melatoninning asosiy vazifasi nima?
+====
+#Uyqu–uyg‘oqlik ritmini boshqarish
+====
+Qon bosimini oshirish
+====
+Metabolizmni tezlashtirish
+====
+Suv almashinuvini tartibga solish
+
++++++
+
+Siydik ajratish gigiyenasida bolalar uchun eng muhim talab?
+====
+#Yetarli miqdorda toza suv iste’moli
+====
+Katta yoshdagilar bilan bir xil ichimlik normasi
+====
+Tuzni ko‘p iste’mol qilish
+====
+Siydikni ushlab turish
+
++++++
+
+Ayiruv tizimi yoshi kichik bolalarda nimaga sezgir?
+====
+#Sovuqqa
+====
+Nurga
+====
+Shovqinga
+====
+Issiqqa
+
++++++
+
+Bolalarda ko‘p tuz iste’mol qilishning xavfi?
+====
+#Buyrak charchashi va shish paydo bo‘lishi
+====
+Buyrak faoliyatini kuchaytiradi
+====
+Siydik kislotasini kamaytiradi
+====
+Siydik ajralishini kamaytiradi
+
++++++
+
+Siydik yo‘llari infeksiyalariga bolalar nega ko‘proq moyil?
+====
+#Immun tizimi yetilmagan
+====
+Siydik yo‘llari uzunligi katta
+====
+Juda qattiq siydik
+====
+Suv iste’moli ko‘p
+
++++++
+
+Bolalarda tunda ko‘p siydik ajralishi qanday holat bilan bog‘liq?
+====
+#Gormon sekretsiyasining pastligi
+====
+Buyrakning kichikligi
+====
+Siydik pH o‘zgarishi
+====
+Suv almashinuvining sekinligi
+
++++++
+
+Enurez (tunda siyib qo‘yish) ko‘proq qaysi yoshda uchraydi?
+====
+#3–5 yosh
+====
+1–2 yosh
+====
+6–10 yosh
+====
+15 yoshdan yuqori
+
++++++
+
+Buyrak gigiyenasi uchun bolaga kuniga qancha suv berish tavsiya etiladi?
+====
+#1–1.5 litr yoshiga qarab
+====
+200–300 ml
+====
+500–700 ml
+====
+Suv bermaslik kerak
+
++++++
+
+Sovuqda o‘tirishning bolalar ayiruv tizimiga ta’siri?
+====
+#Siydik yo‘llari infeksiyasi xavfi oshadi
+====
+Buyrak faoliyati kuchayadi
+====
+Terlash oshadi
+====
+Tuz almashinuvi kamayadi
+
++++++
+
+Bolalarda siydikning rangining oqarishi nimani bildiradi?
+====
+#Ko‘p suv ichishni
+====
+Suv yetishmasligini
+====
+Buyrak yallig‘lanishini
+====
+Tuz ko‘payganini
+
++++++
+
+Bolalarda ayiruv tizimi kasalliklarining oldini olishda eng muhim omil?
+====
+#Gigiyenaga rioya qilish
+====
+Ko‘p yog‘ iste’moli
+====
+Ko‘p o‘tirish
+====
+Sovuq suv ichish
+
++++++
+
+Siydik pufagi gigiyenasida to‘g‘ri odat qaysi?
+====
+#Vaqti-vaqti bilan bo‘shatish
+====
+Siydikni uzoq vaqt ushlab turish
+====
+Kuniga bir marta bo‘shatish
+====
+Faqat kechasi bo‘shatish
+
++++++
+
+Buyrak faoliyatining yoshga xos belgilaridan biri?
+====
+#Siydikning yetarli konsentrlanmasligi
+====
+Mineral almashinuvining pasayishi
+====
+Siydik hajmining kamayishi
+====
+Ko‘p oqsil ajratish
+
++++++
+
+O‘quvchilarda suvsizlanishning birinchi belgisi?
+====
+#Siydikning to‘q sariq rangga kirishi
+====
+Siydikning ko‘payishi
+====
+Mushak og‘rishi
+====
+Sovuqlashish
+
++++++
+
+Uzluksiz gazlangan ichimliklarni iste’mol qilish bolalar ayiruv tizimiga qanday ta’sir qiladi?
+====
+#Urolitiyaz (tosh) xavfini oshiradi
+====
+Buyrakka foyda beradi
+====
+Siydikni suyultiradi
+====
+Suv almashinuvini kamaytiradi
+
++++++
+
+Gormonlar qaysi to‘qima yoki organ tomonidan ishlab chiqariladi?
+====
+#Endokrin bezlar
+====
+Mushaklar
+====
+Nerv tolalari
+====
+Ter bezlari
+
++++++
+
+Qaysi gormon qondagi glyukoza miqdorini kamaytiradi?
+====
+#Insulin
+====
+Glukagon
+====
+Adrenalin
+====
+Tiroksin
+
++++++
+
+Qaysi gormon “stress gormoni” sifatida tanilgan?
+====
+#Kortizol
+====
+Prolaktin
+====
+Melatonin
+====
+Oksitosin
+
++++++
+
+Qaysi bez tiroksin gormonini ishlab chiqaradi?
+====
+#Qalqonsimon bez
+====
+Buyrak usti bezi
+====
+Oshqozonosti bezi
+====
+Gipofiz
+
++++++
+
+Paratgormonning asosiy vazifasi nima?
+====
+#Qondagi kalsiyni oshirish
+====
+Yurak urishini oshirish
+====
+Qondagi glyukozani pasaytirish
+====
+Qon bosimini pasaytirish
+
++++++
+
+Adrenalin qaysi holatda ko‘proq ajraladi?
+====
+#Qo‘rquv yoki stressda
+====
+Uyquda
+====
+Ochlikda
+====
+O‘qishda
+
++++++
+
+Insulin qaysi bezdan ajraladi?
+====
+#Oshqozonosti bezi
+====
+Gipofiz
+====
+Qalqonsimon bez
+====
+Epifiz
+
++++++
+
+Estrogen qaysi organ tomonidan ishlab chiqariladi?
+====
+#Tuxumdon
+====
+Urogenital kanal
+====
+Buyrak usti bezi
+====
+Jigar
+
++++++
+
+Testosteron asosan qayerda ishlab chiqariladi?
+====
+#Moyaklar
+====
+Tuxumdon
+====
+Prostata
+====
+Gipotalamus
+
++++++
+
+Gormonlarning qaysi xususiyati ularga butun organizmga ta’sir qilish imkonini beradi?
+====
+#Qonga bevosita ajralishi
+====
+Faqat bir joyda ishlab chiqarilishi
+====
+Nerv orqali uzatilishi
+====
+Faqat mushak to‘qimasida ishlashi
+
++++++
+
+Antidiuretik gormon (ADG) qanday vazifa bajaradi?
+====
+#Suvning buyraklardan chiqishini kamaytiradi
+====
+Qandni oshiradi
+====
+Yurak qisqarishini oshiradi
+====
+Modda almashinuvini sekinlashtiradi
+
++++++
+
+Ortiqcha tiroksin ajralishi qanday holatga olib keladi?
+====
+#Bazedov kasalligi
+====
+Gipoglikemiya
+====
+Gemofiliya
+====
+Raxit
+
++++++
+
+Prolaktin qaysi jarayonni boshqaradi?
+====
+#Sut ishlab chiqarishni
+====
+Qon bosimini
+====
+Suv-tuz almashinuvini
+====
+Uyqu ritmini
+
++++++
+
+Kortizolning ortiqcha ajralishi qaysi holatga olib kelishi mumkin?
+====
+#Semirish va mushak atrofiyasi
+====
+Kuchli uyquchanlik
+====
+Qon bosimining pasayishi
+====
+Qondagi glyukoza pasayishi
+
++++++
+
+Ko’rish nerv markazi qayerda joylashgan? 
+====
+#miya po’stlog’ining ensa qismida 
+====
+miya po’stlog’ining chakka qismida 
+====
+miya po’stlog’ining tepa qismida 
+====
+orqa miyada
+
++++++
+
+Normal kо’z о’tkirligi qanday aniqlanadi? 
+====
+#ikkita buyum bir-biriga qо’shilib ketmasdan, alohida alohida kо’rinishi uchun zarur bо’lgan, shu ikki narsa orasidagi eng kichik masofa bilan 
+====
+ikkita buyum bir-biriga qо’shilib ketmasdan, alohida alohida kо’rinishi uchun zarur bо’lgan, shu ikki narsa orasidagi eng katta masofa bilan 
+====
+ikkita buyum bir-biriga qо’shilib ketmasdan, alohida alohida kо’rinishi uchun zarur bо’lgan, shu ikki narsa orasidagi eng o’rtacha masofa bilan 
+====
+uchta buyum bir-biriga qо’shilib ketmasdan, alohida alohida kо’rinishi uchun zarur bо’lgan, shu ikki narsa orasidagi eng kichik masofa bilan
+
++++++
+
+Nog’ora parda qayerda joylashgan? 
+====
+#tashqi quloq bilan o’rta quloq o’rtasida 
+====
+o’rta quloq bilan ichki quloq o’rtasida 
+====
+tashqi quloq bilan ichki quloq o’rtasida 
+====
+yevstaxiy naychasida
+
++++++
+
+Kо’z о’tkirligini aniqlash uchun nimadan foydalaniladi? 
+====
+#Golovin jadvalidan 
+====
+Rostometrdan 
+====
+Spirometrdan 
+====
+Perimetr asbobidan
+
++++++
+
+16-17 yoshli bolalarda qon bosimi maksimal va minimali qancha?
+====
+#120-80
+====
+130-90
+====
+60-80
+====
+100-95
+
++++++
+Qonning shaklli elementlari hosil bo‘ladigan asosiy organ qaysi?
+====
+#Suyak ko`migi
+====
+Yurak bo`lmasi
+====
+Qon tomirlari
+====
+Jigar
+
++++++
+
+Tomirlarning ritmik ravishda tebranishiga nima deyiladi?
+====
+#Puls
+====
+Gemoliz
+====
+Aglyutinasiya
+====
+Parabioz
+
++++++
+
+Qon tomirlari qanday xillarda bo‘ladi?
+====
+#Arteriya,vena, kapillar
+====
+To`lqinsimon, mayda, tishli
+====
+Pishiq, kuchsiz, yirik
+====
+Kovak, egri, uzuq
+
++++++
+
+Gemoglobin qayerda uchraydi?
+====
+#Eritrotsitlar tarkibida
+====
+Leykotsitlar tarkibida
+====
+Trombotsitlar tarkibida
+====
+Ilik tarkibida
+
++++++
+
+Odamda qon ivish vaqti qanchaga teng?
+====
+#3-4 daqiqa
+====
+6-7 daqiqa
+====
+0.5-1 daqiqa
+====
+1-2 daqiqa
+
++++++
+
+Leykositlar necha kun yashaydi?
+====
+#2-4 kun
+====
+0,5-1 kun
+====
+5-6 kun
+====
+1-2 kun
+
++++++
+
+Katta qon aylanish doirasi boshlanadigan joy?
+====
+#Yurakning chap qorinchasi
+====
+Yurakning o`ng qorinchasi
+====
+Yurakning chap bo‘lmachasi
+====
+Yurakning o`ng bo‘lmachasi
+
++++++
+
+Kichik qon aylanish doirasi qayerdan boshlanadi?
+====
+#Yurakning o`ng qorinchasi
+====
+Yurakning chap qorinchasi
+====
+Yurakning chap bo‘lmachasi
+====
+Yurakning o`ng bo‘lmachasi
+
++++++
+
+Qon bosimi qaysi asbob bilan o`lchanadi?
+====
+#Tanometr
+====
+Elektrokardiograf
+====
+Miograf
+====
+Ensefalograf
+
++++++
+
+Yurakni bir marta qisqarib bo‘shashi qancha vaqtni tashkil etadi?
+====
+#0.8 s
+====
+0.9 s
+====
+0.6 s
+====
+0.7 s
+
++++++
+
+Qon qaysi to‘qimaga kiradi?
+====
+#biriktiruvchi to‘qimasi
+====
+epiteliy to‘qimasi
+====
+muskul to‘qimasi
+====
+nerv to‘qimasi
+
++++++
+
+Qizil qon tanachalari -…bu qaysi qon hujayralari?
+====
+#Eritrotsit
+====
+Leykotsit
+====
+Trombotsit
+====
+Limfotsit
+
++++++
+
+Qonning tarkibining 55-60% nima tashkil etadi? 
+====
+#plazma
+====
+plazma oqsilari
+====
+shaklli elementlar
+====
+mineral tuzlar
+
++++++
+
+Qonning tarkibining 40-45% nima tashkil etadi? 
+====
+#shaklli elementlar
+====
+plazma
+====
+plazma oqsilari
+====
+mineral tuzlar
+
++++++
+
+Qon ivishida katta biologik ahamiyatga ega bo‘lgan qonning shaklli elementini ko‘rsating?
+====
+#Trombotsit
+====
+Eritrotsit
+====
+Leykotsit
+====
+Limfotsit
+
++++++
+
+Qonga va limfaga tushgan mikroblar va viruslarni zararsizlantiruvchi qonning shaklli elementini ko‘rsating?
+====
+#Leykotsit
+====
+Trombotsit
+====
+Eritrotsit
+====
+Qon plastinkalari
+
++++++
+
+Qayi qon aylanish doirasida yurakning chap qorinchasidan boshlab qon bir oz yuqoriga ko‘tarilib aorta yoyini hosil qiladi?
+====
+#Katta
+====
+O‘rta
+====
+Kichik
+====
+Mayda
+
++++++
+
+Odam yuragi necha qavatdan tuzilgan?
+====
+#3
+====
+4
+====
+2
+====
+1
+
++++++
+
+Odam yuragi qanday kameralardan iborat?
+====
+#ikkita yurak bo‘lmasi va ikkita yurak qorinchasi
+====
+uchta yurak bo‘lmasi va bitta yurak qorinchasi
+====
+bitta yurak bo‘lmasi va uchta yurak qorinchasi
+====
+bo‘lma va qorinchalarga ajralmagan
+
++++++
+
+Yangi tug‘ilgan bolalarda qizilo‘ngach necha sm. bo‘ladi?
+====
+#10 sm
+====
+15 sm
+====
+8 sm
+====
+5 sm
